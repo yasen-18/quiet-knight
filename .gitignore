@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# your own art (tools/make_pet_from_picture.py) and backups stay on this PC
+my_assets/
+my_assets_backup*/
+assets_backup*/

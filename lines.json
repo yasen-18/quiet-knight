@@ -1,0 +1,51 @@
+{
+  "_help": "Edit freely; changes apply the next time the knight speaks. Keep lines short. Categories: idle (most of the time), morning (5-10h), night (22-5h), wake, welcome_back, petted, focus_start, focus_done. Remove a category to use the built-in lines for it.",
+  "idle": [
+    "still here.",
+    "take your time.",
+    "I'll keep watch.",
+    "quiet is good, sometimes.",
+    "one thing at a time.",
+    "you're doing fine.",
+    "the road can wait.",
+    "my armor is a little cold.",
+    "I like this corner.",
+    "it's alright to rest.",
+    "small steps still count.",
+    "drink some water, maybe.",
+    "...hm.",
+    "I wonder where the others went.",
+    "the wind sounds far away."
+  ],
+  "morning": [
+    "morning. the light is soft.",
+    "a new day. slowly, now."
+  ],
+  "night": [
+    "it's late.",
+    "the stars are out, probably.",
+    "don't stay up too long."
+  ],
+  "wake": [
+    "...oh. I dozed off.",
+    "mm. still here."
+  ],
+  "welcome_back": [
+    "welcome back.",
+    "oh, you're back.",
+    "I kept your place."
+  ],
+  "petted": [
+    "...thank you.",
+    "that's nice.",
+    "hm. hm."
+  ],
+  "focus_start": [
+    "I'll be quiet.",
+    "go on. I'm here."
+  ],
+  "focus_done": [
+    "well done. rest a moment.",
+    "time's up. that was good work."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "frame_width": 32,
+  "frame_height": 40,
+  "frames": 6,
+  "frame_ms": [
+    90,
+    80,
+    140,
+    80,
+    90,
+    450
+  ],
+  "loop": false
+}

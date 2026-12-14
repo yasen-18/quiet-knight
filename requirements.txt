@@ -1,0 +1,3 @@
+# Only QtCore/QtGui/QtWidgets are used, so the slim "Essentials" wheel is enough.
+# (Already have the full PySide6 installed? That works too: it includes these.)
+PySide6-Essentials>=6.6
